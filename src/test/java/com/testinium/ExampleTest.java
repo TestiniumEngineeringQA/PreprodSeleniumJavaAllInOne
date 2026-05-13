@@ -54,7 +54,7 @@ public void exampleTest() {
 
     @Test
     public void basicTest01() {
-        steps.goToPage("https://www.amazon.com.tr/");
+        steps.goToPage("https://www.google.com.tr/");
         driver.findElement(By.xpath("//a[1]")).click();
         steps.waitSeconds(2);
         driver.findElement(By.id("nav-logo-sprites")).click();
@@ -502,7 +502,7 @@ public void exampleTest() {
     }
     @Test
     public void failTest() {
-        steps.goToPage("https://www.amazon.com.tr/");
+        steps.goToPage("https://www.facebook.com");
         driver.findElement(By.xpath("//a[1]")).click();
         steps.waitSeconds(2);
         driver.findElement(By.id("nav-logo-sprites")).click();
